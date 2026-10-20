@@ -1,0 +1,48 @@
+# Tarjeta
+
+La integración trae su propia tarjeta y la carga sola; no hay que instalar nada más. En un panel: **Añadir tarjeta → PVPC + Bono Social**. Todo se configura en el editor visual.
+
+![Tarjeta](images/card.png) ![Tarjeta compacta](images/card-compact.png)
+
+Muestra el precio actual (icono coloreado por precio), el mínimo y el máximo de hoy (azul) y de mañana (amarillo), la gráfica por horas en escalones con punta y llano sombreados en los laborables, las facturas (anterior, en curso y estimada) y, si quieres, la evolución de las facturas cerradas. Al pulsar el icono se abre la tarjeta completa en una ventana.
+
+## YAML
+
+Todas las opciones son opcionales.
+
+```yaml
+type: custom:pvpc-bono-social-card
+entity: sensor.pvpc_bs_precio   # se detecta sola
+factura: header                 # header, below_chart o hidden
+prevision: true                 # línea «Factura estimada»
+icon_color: price               # price, period o fijo
+colores: fijo                   # fijo (un color por día) o precio (hoy coloreado por precio)
+color_hoy: "#4269d0"
+color_manana: "#f4bd4a"
+bandas: true                    # punta y llano sombreados
+entity_injection: sensor.pvpc_bs_precio_excedentes   # precio de excedentes, en punteado
+ventana: true                   # al pulsar el icono, la tarjeta completa
+titulo_grafica: PVPC            # "" = sin título
+grafica_facturas: true          # evolución de facturas al pie
+facturas_meses: "6"             # 3, 5, 6, 9 o 12
+titulo_facturas: Facturas
+color_facturas: "#4269d0"
+facturas_importe: true          # importe encima de cada barra
+facturas_tendencia: false       # línea de tendencia
+```
+
+Las opciones de la antigua `pvpc-hourly-pricing-card` (`show_current`, `show_details`, `show_graph`, `show_only_today`) siguen valiendo: basta con cambiar el `type` a `custom:pvpc-bono-social-card`.
+
+## Evolución de facturas en una tarjeta aparte
+
+```yaml
+type: statistics-graph
+entities:
+  - pvpc_bonosocial:facturas_casa   # «casa» = nombre de tu suministro
+stat_types: [max]
+period: month
+days_to_show: 180                   # 150/180/270/365 = últimas 5/6/9/12 facturas
+chart_type: bar
+```
+
+Si la tarjeta sale «Error de configuración», mira las [Preguntas frecuentes](ES-Preguntas-frecuentes).
