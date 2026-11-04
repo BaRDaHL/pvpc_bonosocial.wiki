@@ -4,9 +4,11 @@
 
 ## Install
 
-1. **HACS → ⋮ → Custom repositories** → `https://github.com/BaRDaHL/pvpc_bonosocial`, type **Integration**.
-2. Download **PVPC + Bono Social** and restart Home Assistant.
-3. **Settings → Devices & services → Add integration → PVPC + Bono Social.** Choose the tariff (Peninsula/Balearics) and, optionally, your ESIOS token.
+It is in the **HACS** default store (no custom repository needed).
+
+1. [![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=BaRDaHL&repository=pvpc_bonosocial&category=integration) — or search **PVPC + Bono Social** in HACS.
+2. **Download** it and restart Home Assistant.
+3. [![Add integration](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=pvpc_bonosocial) — or **Settings → Devices & services → Add integration → PVPC + Bono Social.** Choose the tariff (Peninsula/Balearics) and, optionally, your ESIOS token.
 4. If PVPC Next is installed, the wizard offers to import it with its history. Make a backup first ([Migration](Migration)).
 
 Then [add a supply](Supply) to get the bill.

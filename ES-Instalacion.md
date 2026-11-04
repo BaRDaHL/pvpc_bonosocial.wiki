@@ -4,9 +4,11 @@
 
 ## Instalar
 
-1. **HACS → ⋮ → Repositorios personalizados** → `https://github.com/BaRDaHL/pvpc_bonosocial`, tipo **Integración**.
-2. Descarga **PVPC + Bono Social** y reinicia Home Assistant.
-3. **Ajustes → Dispositivos y servicios → Añadir integración → PVPC + Bono Social.** Elige la tarifa (Península/Baleares) y, si lo tienes, tu token de ESIOS.
+Está en la tienda oficial de **HACS** (no hace falta añadir ningún repositorio personalizado).
+
+1. [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=BaRDaHL&repository=pvpc_bonosocial&category=integration) — o busca **PVPC + Bono Social** en HACS.
+2. **Descárgala** y reinicia Home Assistant.
+3. [![Añadir integración](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=pvpc_bonosocial) — o **Ajustes → Dispositivos y servicios → Añadir integración → PVPC + Bono Social.** Elige la tarifa (Península/Baleares) y, si lo tienes, tu token de ESIOS.
 4. Si tienes PVPC Next, el asistente te ofrece importarlo con su historial. Haz antes una copia de seguridad ([Migración](ES-Migracion)).
 
 Después, [añade un suministro](ES-Suministro) para tener la factura.
