@@ -7,17 +7,17 @@ All entities start with `sensor.pvpc_bs_` unless stated.
 | Entity | Meaning |
 |---|---|
 | `precio` | Current price (€/kWh); attributes `price_XXh` and `price_next_day_XXh` |
-| `periodo`, `siguiente_periodo`, `siguiente_periodo_en` | Current energy period, next one and when |
+| `periodo`, `siguiente_periodo`, `siguiente_periodo_en` | Current energy period, next one and time left (duration in hours, shown as "9 h 34 min") |
 | `periodo_potencia`, `siguiente_periodo_potencia`, `potencia_disponible` | Power periods and available power |
 | `precio_minimo`, `precio_maximo`, `precio_medio` | Today's min, max and average |
-| `nivel_precio`, `siguiente_mejor_precio`, `siguiente_mejor_precio_en`, `precios_mejores` | Price level and next cheap hour |
+| `nivel_precio`, `siguiente_mejor_precio`, `siguiente_mejor_precio_en`, `precios_mejores` | Price level and next cheap hour (the "… in" entities are durations in hours) |
 | `precio_excedentes`, `precio_indexado`, `precio_omie`, `ajuste_gas` | With the ESIOS private API |
 
 ## Per supply
 
 | Entity | Meaning |
 |---|---|
-| `factura_actual` | Forecast of the current bill; attributes: spent so far, range, breakdown |
+| `factura_actual` | "Current period bill forecast": what the current period is expected to cost when it closes (on the card, "Current bill" is what has been spent so far); attributes: spent so far, range, breakdown |
 | `factura_anterior` | Last closed bill: estimated, or the real one with its deviation |
 | `coste_hoy` | Today's cost |
 | `precio_real` | Real cost of one more kWh this hour, with bonus and taxes |

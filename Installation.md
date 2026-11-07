@@ -19,4 +19,4 @@ HACS shows the new version: **Download**, restart Home Assistant and reload the 
 
 ## Integration options
 
-Tariff, power for *available power*, price level target, update frequencies and the optional **ESIOS private API** (adds surplus, indexed, OMIE and gas adjustment prices).
+Tariff, "Next best price" target, update rate of the countdowns and the optional **ESIOS private API** (adds surplus, indexed, OMIE and gas adjustment prices). The contracted power is asked for only once, when adding the supply; *available power* comes from there too.

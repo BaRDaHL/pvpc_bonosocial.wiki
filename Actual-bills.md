@@ -21,3 +21,5 @@ Entering the real bill fixes the meter reading date, recalibrates the meter (it 
 ## Bill history
 
 Each closed period is stored in the statistic `pvpc_bonosocial:facturas_<supply>`. Periods before your first known bill are **calculated from stored consumption** (up to 12 periods back) and drawn as an outline in the [card](Card) until you enter the real bill. Calculated bills are not used for calibration or for the bonus carry-over.
+
+A closed period with hours of missing consumption (the meter is newer than the bill, or Datadis has not published yet) does not leave any bonus balance for the following periods either: what was not measured is not energy you saved. As soon as the consumption arrives, or you enter the real bill, the balance is corrected automatically. And a real bill that does not match the meter (official reading ÷ meter outside 0.8–1.2) does not calibrate it, and a notice appears in **Repairs** until you correct it; the other bills keep calibrating.

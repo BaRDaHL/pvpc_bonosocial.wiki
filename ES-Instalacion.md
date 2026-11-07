@@ -19,4 +19,4 @@ HACS avisa de la versión nueva: **Descargar**, reinicia Home Assistant y recarg
 
 ## Opciones de la integración
 
-Tarifa, potencia para la *potencia disponible*, objetivo del nivel de precio, frecuencias de actualización y la **API privada de ESIOS** opcional (añade los precios de excedentes, indexado, OMIE y ajuste del gas).
+Tarifa, objetivo de «Siguiente mejor precio», frecuencia de actualización de las cuentas atrás y la **API privada de ESIOS** opcional (añade los precios de excedentes, indexado, OMIE y ajuste del gas). La potencia contratada se pide una sola vez, al añadir el suministro; de ahí sale también la *potencia disponible*.

@@ -7,17 +7,17 @@ Todas empiezan por `sensor.pvpc_bs_` salvo que se indique.
 | Entidad | Qué es |
 |---|---|
 | `precio` | Precio actual (€/kWh); atributos `price_XXh` y `price_next_day_XXh` |
-| `periodo`, `siguiente_periodo`, `siguiente_periodo_en` | Periodo de energía actual, el siguiente y cuándo |
+| `periodo`, `siguiente_periodo`, `siguiente_periodo_en` | Periodo de energía actual, el siguiente y cuánto falta (duración en horas, se ve como «9 h 34 min») |
 | `periodo_potencia`, `siguiente_periodo_potencia`, `potencia_disponible` | Periodos de potencia y potencia disponible |
 | `precio_minimo`, `precio_maximo`, `precio_medio` | Mínimo, máximo y media de hoy |
-| `nivel_precio`, `siguiente_mejor_precio`, `siguiente_mejor_precio_en`, `precios_mejores` | Nivel del precio y próxima hora barata |
+| `nivel_precio`, `siguiente_mejor_precio`, `siguiente_mejor_precio_en`, `precios_mejores` | Nivel del precio y próxima hora barata (las entidades «… en» son duraciones en horas) |
 | `precio_excedentes`, `precio_indexado`, `precio_omie`, `ajuste_gas` | Con la API privada de ESIOS |
 
 ## Por suministro
 
 | Entidad | Qué es |
 |---|---|
-| `factura_actual` | Previsión de la factura en curso; atributos: gastado hasta ahora, rango, desglose |
+| `factura_actual` | «Previsión de factura del periodo»: lo que se prevé pagar al cerrar el periodo en curso (en la tarjeta, «Factura periodo en curso» es lo gastado hasta hoy); atributos: gastado hasta ahora, rango, desglose |
 | `factura_anterior` | Última factura cerrada: estimada, o la real con su desviación |
 | `coste_hoy` | Coste de hoy |
 | `precio_real` | Lo que cuesta de verdad un kWh más en esta hora, con bono e impuestos |

@@ -21,3 +21,5 @@ Al introducir la factura real se fija la fecha de lectura, se recalibra el medid
 ## Evolución de las facturas
 
 Cada periodo cerrado se guarda en la estadística `pvpc_bonosocial:facturas_<suministro>`. Los periodos anteriores a la primera factura conocida se **calculan con el consumo guardado** (hasta 12 periodos atrás) y salen en la [tarjeta](ES-Tarjeta) solo con el borde hasta que metas la real. Las calculadas no cuentan para la calibración ni para el arrastre del bono.
+
+Un periodo cerrado al que le faltan horas de consumo (el medidor es más nuevo que la factura, o Datadis no ha publicado) tampoco deja saldo de bono para los siguientes: lo que no se midió no es que no se gastara. En cuanto llega el consumo, o metes la factura real, el saldo se corrige solo. Y una factura real que no cuadra con el medidor (contador ÷ medidor fuera de 0,8–1,2) no calibra, y sale un aviso en **Reparaciones** hasta que la corrijas; las demás facturas siguen calibrando.
