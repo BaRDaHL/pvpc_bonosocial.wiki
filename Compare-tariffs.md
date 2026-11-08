@@ -2,6 +2,11 @@
 
 Compares **what you actually paid over the last 12 months** (real bills, or estimated/calculated ones where missing) with the offers in the [official CNMC comparator](https://comparador.cnmc.gob.es/), using your postal code, your power and **your real peak/standard/off-peak consumption**.
 
+*From the card, with made-up data and retailers (light and dark theme):*
+
+![Comparison in the card](images/compare-card-light.png)
+![Comparison in the card](images/compare-card-dark.png)
+
 ![Comparison](images/compare-notification.png)
 
 *Example with made-up data and supplier names. Sent to Telegram, full and short format:*

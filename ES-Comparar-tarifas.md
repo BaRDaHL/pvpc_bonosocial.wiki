@@ -2,6 +2,11 @@
 
 Compara **lo que has pagado de verdad en los últimos 12 meses** (facturas reales o, si faltan, las estimadas o calculadas) con las ofertas del [comparador oficial de la CNMC](https://comparador.cnmc.gob.es/), con tu código postal, tu potencia y **tu consumo real en punta, llano y valle**.
 
+*Desde la tarjeta, con datos y comercializadoras inventados (tema claro y oscuro):*
+
+![Comparativa en la tarjeta](images/compare-card-light.png)
+![Comparativa en la tarjeta](images/compare-card-dark.png)
+
 ![Comparativa](images/compare-notification.png)
 
 *Ejemplo con datos y comercializadoras inventados. Enviada a Telegram, formato completo y breve:*
