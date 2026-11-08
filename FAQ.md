@@ -1,7 +1,10 @@
 # FAQ
 
-**The card shows "Configuration error".**
-Reload the browser (Ctrl+F5) or reset the frontend cache in the mobile app. If it persists, check **Settings → Dashboards → ⋮ → Resources** for `/pvpc_bonosocial/pvpc-bono-social-card.js`.
+**Can I use it just for the prices?**
+Yes, with any tariff: Home Assistant 2025.11 or later is all you need. The supply, the bill and the rest are optional.
+
+**The card shows "Configuration error" or the old version.**
+Since v1.2.3 it reloads by itself after updating. If not, reload the browser (Ctrl+F5) or, on the mobile app, **Settings → Companion app → Troubleshooting → Reset frontend cache**. If it persists, check **Settings → Dashboards → ⋮ → Resources** for `/pvpc_bonosocial/pvpc-bono-social-card.js`.
 
 **My old `pvpc-hourly-pricing-card` cards show an error.**
 Since v1.1.10 this card no longer answers to that name. Change `type: custom:pvpc-hourly-pricing-card` to `type: custom:pvpc-bono-social-card`; the old options keep working.

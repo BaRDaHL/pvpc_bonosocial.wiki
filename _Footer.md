@@ -1,1 +1,1 @@
-[PVPC + Bono Social](https://github.com/BaRDaHL/pvpc_bonosocial) · MIT © 2026 BaRDaHL · Unofficial tool / Herramienta no oficial · [☕ Buy me a coffee / Invítame a un café](https://buymeacoffee.com/bardahl)
+[PVPC + Bono Social](https://github.com/BaRDaHL/pvpc_bonosocial) · MIT © 2026 BaRDaHL · Herramienta no oficial / Unofficial tool · [☕ Invítame a un café / Buy me a coffee](https://buymeacoffee.com/bardahl)

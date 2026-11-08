@@ -2,9 +2,15 @@
 
 The integration ships and loads its own card; nothing else to install. In a dashboard: **Add card → PVPC + Bono Social**. Everything is set in the visual editor.
 
-![Card](images/card.png) ![Compact card](images/card-compact.png)
+![Card, light theme](images/card-small-light-v2.png) ![Card, dark theme](images/card-small-dark-v2.png)
 
-It shows the current price (icon coloured by price), today's (blue) and tomorrow's (yellow) min/max, a stepped hourly chart with peak and standard hours shaded on working days, the bills (previous, current and forecast) and, optionally, the history of closed bills. Tap the icon to open the full card in a window.
+It shows the current price (icon coloured by price), today's (blue) and tomorrow's (yellow) min/max, a stepped hourly chart with peak and standard hours shaded on working days, the bills (previous, current and forecast) and, optionally, the history of closed bills.
+
+Tap the icon to open the full card in a window, with the **Compare tariffs** button: it opens, alongside (below on mobile), the top 5 offers with CNMC links and the **Send to Telegram** button ([Compare tariffs](Compare-tariffs)).
+
+| With bill history | Daily min and max in rows |
+|---|---|
+| ![With bill history](images/card.png) | ![Min and max in rows](images/card-rows-v2.png) |
 
 ## YAML
 
@@ -13,7 +19,13 @@ All options are optional.
 ```yaml
 type: custom:pvpc-bono-social-card
 entity: sensor.pvpc_bs_precio   # detected automatically
+current: true                   # this hour's price, in large type
+details: true                   # min and max
+graph: true                     # the chart
+next_day: true                  # include tomorrow
 factura: header                 # header, below_chart or hidden
+factura_anterior: true          # "Previous period bill" line
+factura_actual: true            # "Current period bill" line
 prevision: true                 # "Estimated bill" line
 icon_color: price               # price, period or fijo
 colores: fijo                   # fijo (one colour per day) or precio (today coloured by price)

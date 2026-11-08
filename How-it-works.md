@@ -12,6 +12,6 @@ Rebuilt like the regulated supplier's (COR): power term (tolls, charges and mark
 ## Accuracy
 
 - **Formula:** 21 of 21 real COR bills to the cent (with the bill's kWh).
-- **With a meter:** uncalibrated, about €1–2 per bill; with bills entered, **€0.45 average error** (max €1.27) over 8 real bills.
+- **With a meter:** with bills entered, **€0.45 average error** (max €1.27) over 8 real bills. The first one, still uncalibrated, was off by €2.68.
 - **Mid-period forecast:** depends on how your consumption changes; `factura_actual` gives a low–high range.
 - **Contract changes mid-period:** calculated in segments. A bonus starting or ending mid-period is an estimate until you enter the real bill.

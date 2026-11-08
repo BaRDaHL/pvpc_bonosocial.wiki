@@ -1,6 +1,11 @@
 # Instalación
 
-**Requisitos:** suministro 2.0TD (≤ 15 kW) con PVPC en la Península o Baleares (Canarias, Ceuta y Melilla: solo precios); Home Assistant 2025.11 o posterior. Para la factura hace falta además el consumo horario (un sensor de energía como un Shelly EM, una estadística externa o [Datadis](ES-Datadis)).
+## Requisitos
+
+- **Home Assistant 2025.11** o posterior. Con eso ya tienes **los precios del PVPC**, tengas la tarifa que tengas.
+- **Para la factura** (opcional):
+  - suministro **2.0TD** (hasta 15 kW) con **PVPC**, en la Península o Baleares (en Canarias, Ceuta y Melilla solo hay precios);
+  - una **fuente de consumo horario**: un sensor de energía (un Shelly EM, por ejemplo), una estadística externa o [Datadis](ES-Datadis).
 
 ## Instalar
 
@@ -15,7 +20,7 @@ Después, [añade un suministro](ES-Suministro) para tener la factura.
 
 ## Actualizar
 
-HACS avisa de la versión nueva: **Descargar**, reinicia Home Assistant y recarga el navegador (Ctrl+F5). En la app del móvil: **Ajustes → Aplicación complementaria → Solución de problemas → Restablecer la caché del frontend**.
+HACS avisa de la versión nueva: **Descargar** y reinicia Home Assistant. La tarjeta se recarga sola (desde la v1.2.3 su dirección cambia con cada versión). Si aun así ves la vieja, mira las [Preguntas frecuentes](ES-Preguntas-frecuentes).
 
 ## Opciones de la integración
 

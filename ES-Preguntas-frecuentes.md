@@ -1,7 +1,10 @@
 # Preguntas frecuentes
 
-**La tarjeta sale «Error de configuración».**
-Recarga el navegador (Ctrl+F5) o restablece la caché del frontend en la app del móvil. Si sigue, comprueba en **Ajustes → Paneles → ⋮ → Recursos** que está `/pvpc_bonosocial/pvpc-bono-social-card.js`.
+**¿La puedo usar solo para los precios?**
+Sí, con cualquier tarifa: basta con Home Assistant 2025.11 o posterior. El suministro, la factura y lo demás son opcionales.
+
+**La tarjeta sale «Error de configuración» o sigue la versión vieja.**
+Desde la v1.2.3 se recarga sola al actualizar. Si no, recarga el navegador (Ctrl+F5) o, en la app del móvil, **Ajustes → Aplicación complementaria → Solución de problemas → Restablecer la caché del frontend**. Si sigue, comprueba en **Ajustes → Paneles → ⋮ → Recursos** que está `/pvpc_bonosocial/pvpc-bono-social-card.js`.
 
 **Mis tarjetas `pvpc-hourly-pricing-card` dan error.**
 Desde la v1.1.10 esta tarjeta ya no responde a ese nombre. Cambia `type: custom:pvpc-hourly-pricing-card` por `type: custom:pvpc-bono-social-card`; las opciones antiguas siguen valiendo.

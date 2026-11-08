@@ -1,6 +1,11 @@
 # Installation
 
-**Requirements:** 2.0TD supply (≤ 15 kW) on PVPC, mainland Spain or Balearic Islands (Canary Islands, Ceuta and Melilla: prices only); Home Assistant 2025.11+. For the bill you also need hourly consumption (an energy sensor such as a Shelly EM, an external statistic or [Datadis](Datadis)).
+## Requirements
+
+- **Home Assistant 2025.11** or later. That is enough for **the PVPC prices**, whatever your tariff.
+- **For the bill** (optional):
+  - a **2.0TD** supply (up to 15 kW) on **PVPC**, in mainland Spain or the Balearic Islands (the Canary Islands, Ceuta and Melilla get prices only);
+  - an **hourly consumption source**: an energy sensor (a Shelly EM, for example), an external statistic or [Datadis](Datadis).
 
 ## Install
 
@@ -15,7 +20,7 @@ Then [add a supply](Supply) to get the bill.
 
 ## Update
 
-HACS shows the new version: **Download**, restart Home Assistant and reload the browser (Ctrl+F5). On the mobile app: **Settings → Companion app → Troubleshooting → Reset frontend cache**.
+HACS shows the new version: **Download** and restart Home Assistant. The card reloads by itself (since v1.2.3 its address changes with every version). If you still see the old one, see the [FAQ](FAQ).
 
 ## Integration options
 

@@ -4,8 +4,6 @@ Un mensaje por la mañana con los precios de hoy y otro por la noche con los de 
 
 ![Resumen por Telegram](images/telegram-summary.png)
 
-*Ejemplo con datos inventados: el mensaje de la noche (mañana frente a hoy) con el formato por defecto, «barras de color».*
-
 ## Requisito: un bot de Telegram en Home Assistant
 
 Para enviar a Telegram necesitas la integración **[Telegram bot](https://www.home-assistant.io/integrations/telegram_bot/)** configurada en Home Assistant: crea un bot con [@BotFather](https://t.me/BotFather), añade la integración con su token y permite tu chat. Crea una entidad de notificación por chat, que es el destino que eliges abajo. Sin ella puedes enviar igualmente a cualquier otra notificación (por ejemplo, la app del móvil).
@@ -15,8 +13,10 @@ Para enviar a Telegram necesitas la integración **[Telegram bot](https://www.ho
 **Ajustes → Dispositivos y servicios → PVPC + Bono Social → Añadir resumen por notificación**:
 
 - **Destino**: un chat de Telegram (la entidad de notificación que crea la integración de Telegram de HA; el ID del chat no hay que escribirlo) o cualquier otra notificación (la app del móvil, por ejemplo, en texto plano). Puedes añadir varios.
-- **Horas** (por defecto 07:00 y 21:05); cada mensaje se puede desactivar.
+- **Horas** de cada mensaje; cada uno se puede desactivar.
 - Mejores franjas, horas por franja, consumo y factura, letra del periodo (P/L/V), color en los días de valle, **formato de la tabla** (cinco estilos) y si el de la noche incluye las horas que quedan de hoy.
+
+**Por defecto:** los dos mensajes activos, a las 07:00 y a las 21:05; 4 franjas por la mañana y 3 por la noche, de 3 horas; con el consumo del día y sin la factura; con la letra del periodo; formato «barras de color»; y por la noche, también las horas que quedan de hoy.
 
 ## Formatos de la tabla
 
@@ -26,7 +26,7 @@ Para enviar a Telegram necesitas la integración **[Telegram bot](https://www.ho
 
 Mensaje de la mañana (precios de hoy y mejores franjas que quedan):
 
-![Mensaje de la mañana](images/telegram-today.png)
+![Mensaje de la mañana](images/telegram-today-v2.png)
 
 ## Probar
 

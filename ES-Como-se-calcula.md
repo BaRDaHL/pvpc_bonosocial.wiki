@@ -12,6 +12,6 @@ Se rehace como la de la comercializadora de referencia (COR): término de potenc
 ## Precisión
 
 - **Fórmula:** 21 de 21 facturas reales de la COR al céntimo (con los kWh de la factura).
-- **Con un medidor:** sin calibrar, unos 1–2 € por factura; con facturas introducidas, **0,45 € de error medio** (máximo 1,27 €) en 8 facturas reales.
+- **Con un medidor:** con facturas introducidas, **0,45 € de error medio** (máximo 1,27 €) en 8 facturas reales. La primera, todavía sin calibrar, se desvió 2,68 €.
 - **Previsión a mitad de periodo:** depende de cuánto cambie tu consumo; `factura_actual` da un rango bajo–alto.
 - **Cambios de contrato a mitad de periodo:** se calculan por tramos. Si el bono empieza o acaba a mitad de periodo, es una estimación hasta que metas la factura real.
