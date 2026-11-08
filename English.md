@@ -2,7 +2,7 @@
 
 Spanish PVPC hourly prices and your electricity bill to the cent, with or without the social bonus, in Home Assistant.
 
-![Card, light theme](images/card-small-light-v2.png) ![Card, dark theme](images/card-small-dark-v2.png)
+![Card, light theme](images/card-v3-light.png) ![Card, dark theme](images/card-v3-dark.png)
 
 **Start here:** [Installation](Installation) → [Supply](Supply) → [Card](Card).
 

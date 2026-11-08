@@ -2,7 +2,7 @@
 
 Precios horarios del PVPC y tu factura de la luz al céntimo, con o sin bono social, en Home Assistant.
 
-![Tarjeta, tema claro](images/card-small-light-v2.png) ![Tarjeta, tema oscuro](images/card-small-dark-v2.png)
+![Tarjeta, tema claro](images/card-v3-light.png) ![Tarjeta, tema oscuro](images/card-v3-dark.png)
 
 **Empieza aquí:** [Instalación](ES-Instalacion) → [Suministro](ES-Suministro) → [Tarjeta](ES-Tarjeta).
 
