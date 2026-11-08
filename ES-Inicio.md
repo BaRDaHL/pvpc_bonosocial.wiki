@@ -6,6 +6,8 @@ Precios horarios del PVPC y tu factura de la luz al céntimo, con o sin bono soc
 
 **Empieza aquí:** [Instalación](ES-Instalacion) → [Suministro](ES-Suministro) → [Tarjeta](ES-Tarjeta).
 
+Gratis y lo seguirá siendo. Si te ayuda, [invítame a un café ☕](https://buymeacoffee.com/bardahl).
+
 | Guía | Para qué |
 |---|---|
 | [Instalación](ES-Instalacion) | HACS, primera configuración, actualizar |

@@ -21,7 +21,8 @@ color_hoy: "#4269d0"
 color_manana: "#f4bd4a"
 bandas: true                    # punta y llano sombreados
 entity_injection: sensor.pvpc_bs_precio_excedentes   # precio de excedentes, en punteado
-ventana: true                   # al pulsar el icono, la tarjeta completa
+ventana: true                   # al pulsar el icono, la tarjeta completa (con «Comparar tarifas»)
+extremos: columnas              # mínimo y máximo diarios: columnas (hoy | mañana) o filas (un día por fila)
 titulo_grafica: PVPC            # "" = sin título
 grafica_facturas: true          # evolución de facturas al pie
 facturas_meses: "6"             # 3, 5, 6, 9 o 12

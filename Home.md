@@ -6,6 +6,8 @@ PVPC hourly prices and your electricity bill to the cent, with or without the so
 
 **Start here:** [Installation](Installation) → [Supply](Supply) → [Card](Card).
 
+Free and always will be. If it helps you, [buy me a coffee ☕](https://buymeacoffee.com/bardahl).
+
 | Guide | What for |
 |---|---|
 | [Installation](Installation) | HACS, first setup, updating |

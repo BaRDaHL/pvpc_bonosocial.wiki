@@ -36,4 +36,5 @@ Estadísticas: `pvpc_bonosocial:coste_<suministro>` ([panel de Energía](ES-Pane
 |---|---|
 | `pvpc_bonosocial.conciliar_factura` | `suministro`, `inicio`, `fin`, `emision`, `kwh_p1`, `kwh_p2`, `kwh_p3`, `total`, `kwh_bonificados` |
 | `pvpc_bonosocial.enviar_resumen` | `manana`, `destino`, `dry_run` |
-| `pvpc_bonosocial.comparar_tarifas` | `suministro`, `destino`, `notificacion` |
+| `pvpc_bonosocial.comparar_tarifas` | `suministro`, `destino`, `notificacion`, `enviar` |
+| `pvpc_bonosocial.enviar_comparativa` | `suministro`, `destino` |

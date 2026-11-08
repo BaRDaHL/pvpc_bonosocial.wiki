@@ -21,7 +21,8 @@ color_hoy: "#4269d0"
 color_manana: "#f4bd4a"
 bandas: true                    # shade peak and standard hours
 entity_injection: sensor.pvpc_bs_precio_excedentes   # surplus price, dotted
-ventana: true                   # tap the icon for the full card
+ventana: true                   # tap the icon for the full card (with "Compare tariffs")
+extremos: columnas              # daily min and max: columnas (today | tomorrow) or filas (one day per row)
 titulo_grafica: PVPC            # "" = no title
 grafica_facturas: true          # bill history at the bottom
 facturas_meses: "6"             # 3, 5, 6, 9 or 12

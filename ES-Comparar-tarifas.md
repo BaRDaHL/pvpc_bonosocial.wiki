@@ -13,9 +13,12 @@ Compara **lo que has pagado de verdad en los últimos 12 meses** (facturas reale
 ## Uso
 
 - Necesita el **código postal** del suministro ([Suministro](ES-Suministro)).
-- Botón **Comparar tarifas** del suministro, o servicio `pvpc_bonosocial.comparar_tarifas`.
+- Botón **Comparar tarifas** en la ventana de la [tarjeta](ES-Tarjeta) (debajo de la gráfica de facturas): abre un anexo con el veredicto, lo que pagas y las 5 mejores ofertas, y no envía nada; al pie, **Enviar a Telegram** (o al destino que tengas) manda la última comparativa.
+- También el botón **Comparar tarifas** del suministro o el servicio `pvpc_bonosocial.comparar_tarifas` (`enviar: false` para no mandarla al destino). `pvpc_bonosocial.enviar_comparativa` reenvía la última sin volver a consultar a la CNMC.
 - Opcional: comparativa automática el día 2 de cada mes, envío a cualquier notificación (para Telegram hace falta la integración [Telegram bot](ES-Resumen-Telegram#requisito-un-bot-de-telegram-en-home-assistant)), solo si el ahorro supera un umbral, formato completo o breve (rueda ⚙ → paso *Factura*).
 - Resultado: `sensor.pvpc_bs_mejor_alternativa` (ahorro anual de la mejor oferta; las 5 mejores en los atributos) y una notificación con las 3 mejores.
+- **Enlaces a la CNMC con tus datos:** cada oferta lleva a su ficha oficial y «Ver las N ofertas» abre el listado del comparador ya calculado con tu código postal, tu potencia y tu consumo (en la tarjeta y en Telegram).
+- **PVPC según la CNMC:** el del último año y la previsión de la CNMC para el año que viene; con bono, también la previsión aproximada con tu bono (la rebaja que el bono hizo en tus facturas).
 
 ## A tener en cuenta
 
@@ -24,3 +27,4 @@ Compara **lo que has pagado de verdad en los últimos 12 meses** (facturas reale
 - Con menos de un año de facturas se extrapola (y se avisa).
 - **Se envía a la CNMC:** código postal, potencias y kWh anuales por periodo. Nada más.
 - La API del comparador no está documentada y a veces se cae; se conserva el resultado anterior.
+- Los precios son los que publica la CNMC y pueden estar desfasados: confírmalos con la comercializadora antes de contratar.
