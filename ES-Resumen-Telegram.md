@@ -18,6 +18,8 @@ Para enviar a Telegram necesitas la integración **[Telegram bot](https://www.ho
 
 **Por defecto:** los dos mensajes activos, a las 07:00 y a las 21:05; 4 franjas por la mañana y 3 por la noche, de 3 horas; con el consumo del día y sin la factura; con la letra del periodo; formato «barras de color»; y por la noche, también las horas que quedan de hoy.
 
+Con [Datadis](ES-Datadis) como única fuente, el consumo del día llega con retraso, y el mensaje de la noche lo dice: «≈… kWh (estimado; datos hasta …)» si se ha estimado lo pendiente, «Consumido hasta 14:00» si solo cuenta lo recibido, o «sin datos todavía». La factura en curso sale con «≈ … provisional» mientras falten horas.
+
 ## Formatos de la tabla
 
 | Precio delante | Color en el precio | Barra de ancho fijo | Dos columnas |

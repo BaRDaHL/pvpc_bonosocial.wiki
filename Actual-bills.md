@@ -4,6 +4,18 @@ Entering the real bill fixes the meter reading date, recalibrates the meter (it 
 
 ## Enter a bill
 
+**From the card** (the easiest way): tap the icon and, in the window, **Upload bill**.
+
+1. **Choose PDF or ZIP**: one or more PDFs, or a ZIP (at most 12 files).
+2. Each bill shows what was read: period, issue date, total, kWh in P1/P2/P3 and discounted kWh. Check it against the bill and fix whatever is needed; **Remove** drops one. The ones that could not be read are listed at the end.
+3. **Save**: they all go in at once.
+
+No PDF? **Add by hand** opens a blank bill. You need an administrator user.
+
+![Upload bill from the card](images/upload-bill-v3-light.png)
+
+**From the settings:**
+
 1. Gear icon **⚙** of the supply → **Enter actual bill**.
 2. Upload the **PDF**: period, issue date, kWh in P1/P2/P3, total and discounted kWh are read automatically.
 3. Check and confirm. Then **Add another bill** or **Finish**.
@@ -14,7 +26,8 @@ Entering the real bill fixes the meter reading date, recalibrates the meter (it 
 
 - A bill overlapping an existing one (e.g. a corrective bill) replaces it. A credit note asks for the bill that replaces it.
 - The PDF is read inside your Home Assistant and deleted afterwards.
-- Automations: service `pvpc_bonosocial.conciliar_factura`.
+- If the bill includes the refund of the **guarantee deposit**, the reader subtracts it from the total: it is not electricity.
+- Automations: service `pvpc_bonosocial.conciliar_factura` (and `pvpc_bonosocial.leer_facturas` to read PDFs without entering them).
 
 > ⚠️ Automatic PDF reading only supports **Comercializadora Regulada, Gas & Power (Naturgy)**. Other suppliers: type the data by hand, or see [Volunteers](Volunteers).
 

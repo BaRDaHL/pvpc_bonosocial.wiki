@@ -4,13 +4,27 @@ La integración trae su propia tarjeta y la carga sola; no hay que instalar nada
 
 ![Tarjeta, tema claro](images/card-v3-light.png) ![Tarjeta, tema oscuro](images/card-v3-dark.png)
 
-Muestra el precio actual con el icono coloreado por precio, el mínimo y el máximo de hoy (azul) y de mañana (amarillo), la gráfica por horas con punta y llano sombreados en los laborables, las facturas (en curso y estimada; la anterior, si la activas) y, si quieres, la evolución de las facturas cerradas.
+Muestra el precio actual con el icono coloreado por precio, el mínimo y el máximo de hoy (azul) y de mañana (amarillo), la gráfica por horas con punta y llano sombreados en los laborables, las facturas (en curso y estimada; la anterior, si la activas) y, si quieres, la evolución de las facturas cerradas. Un importe con «≈» es provisional: lleva estimadas horas que la fuente aún no ha publicado (o, sin fuente, es aproximado).
 
-Al pulsar el icono se abre la tarjeta completa en una ventana, con el botón **Comparar tarifas**: abre al lado (debajo en el móvil) las 4 mejores ofertas con enlace a la CNMC y el botón **Enviar a Telegram** ([Comparar tarifas](ES-Comparar-tarifas)).
+La tarjeta y su editor salen en el idioma de Home Assistant: español, inglés, catalán, gallego o euskera (en otros, en inglés).
 
 | Con la evolución de facturas | Mínimo y máximo en filas |
 |---|---|
 | ![Con evolución de facturas](images/card-facturas-v3.png) | ![Mínimo y máximo en filas](images/card-rows-v3.png) |
+
+## La ventana
+
+Al pulsar el icono se abre la tarjeta completa en una ventana: con las tres facturas, los mínimos y máximos, la gráfica y la evolución de facturas, aunque la del panel la tengas más sencilla. Debajo hay hasta tres botones. Cada uno abre su panel a la derecha (debajo en el móvil), y al abrir uno se cierra el que hubiera:
+
+- **Subir factura** (si la tarjeta tiene un suministro): eliges uno o varios PDF, o un ZIP, y se leen en tu Home Assistant. Cada factura sale con sus datos (periodo, emisión, total y kWh) para que los revises y corrijas antes de **Guardar**; las que no se pueden leer salen aparte. Sin PDF, **Añadir a mano**. Más en [Facturas reales](ES-Facturas).
+- **Comparar tarifas**: pregunta a la CNMC y enseña el veredicto, lo que pagas, las 3 mejores ofertas con su enlace, el termómetro, los avisos y el botón **Enviar a Telegram** (o al destino que hayas elegido). Más en [Comparar tarifas](ES-Comparar-tarifas).
+- **Histórico**: un mes por fila con la mejor oferta, la previsión de la CNMC y lo pagado; al tocar un mes, sus 3 ofertas más baratas. Más en [Histórico](ES-Comparar-tarifas#histórico).
+
+Guardar facturas y comparar tarifas necesitan un usuario administrador de Home Assistant.
+
+| Subir factura | Histórico |
+|---|---|
+| ![Subir factura](images/upload-bill-v3-light.png) | ![Histórico de comparativas](images/history-card-v3-light.png) |
 
 ## Editor
 

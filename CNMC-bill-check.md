@@ -8,7 +8,9 @@ Gear icon **⚙** of the supply → **Change supply details** → last step: **C
 
 ## Result
 
-`sensor.pvpc_bs_comprobacion_factura`: *correct* (≤ €0.10 difference), *does not match*, *not comparable* (the CNMC does not apply the bonus carry-over), *not checked* or *CNMC not responding* (retried at night). Attributes: charged, CNMC amount, difference and breakdown. A mismatch raises a **Repairs** notice; ignore it and it will not come back for that bill.
+`sensor.pvpc_bs_comprobacion_factura`: *correct* (up to €0.99 difference: below that it is almost always the hourly split of the curve, not a bill error), *does not match*, *not comparable* (the CNMC does not apply the bonus carry-over, or hourly consumption is missing), *approximate* (supply without a source: no real hourly curve, no notice), *not checked* or *CNMC not responding* (retried at night). Attributes: charged, CNMC amount, difference and breakdown. A mismatch raises a **Repairs** notice; ignore it and it will not come back for that bill.
+
+At startup, bills already checked are reviewed with the current rules (margin, bonus limit, carry-over) without asking the CNMC again, and the notices are brought in line with them.
 
 The hourly curve is scaled to the bill's meter kWh in each period, so a difference comes from the bill, not from your meter.
 

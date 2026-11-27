@@ -4,6 +4,18 @@ Al introducir la factura real se fija la fecha de lectura, se recalibra el medid
 
 ## Introducir una factura
 
+**Desde la tarjeta** (lo más cómodo): pulsa el icono y, en la ventana, **Subir factura**.
+
+1. **Elegir PDF o ZIP**: uno o varios PDF, o un ZIP (como mucho 12 archivos).
+2. Cada factura sale con lo leído: periodo, emisión, total, kWh de P1/P2/P3 y kWh bonificados. Revísalo tal como viene en la factura y corrige lo que haga falta; **Quitar** descarta una. Las que no se han podido leer salen al final, en «Se quedan fuera».
+3. **Guardar**: entran todas de una vez.
+
+Sin PDF, **Añadir a mano** abre una factura en blanco. Hace falta un usuario administrador.
+
+![Subir factura desde la tarjeta](images/upload-bill-v3-light.png)
+
+**Desde la configuración:**
+
 1. Rueda dentada **⚙** del suministro → **Introducir factura real**.
 2. Sube el **PDF**: se leen solos el periodo, la emisión, los kWh de P1/P2/P3, el total y los kWh bonificados.
 3. Revisa y confirma. Después, **Añadir otra factura** o **Terminar**.
@@ -14,7 +26,8 @@ Al introducir la factura real se fija la fecha de lectura, se recalibra el medid
 
 - Una factura que se solapa con otra (una rectificativa, por ejemplo) la sustituye. Un abono pide la factura que lo sustituye.
 - El PDF se lee en tu Home Assistant y se borra al terminar.
-- Desde automatizaciones: servicio `pvpc_bonosocial.conciliar_factura`.
+- Si la factura trae la devolución del **depósito de garantía**, el lector la descuenta del total: no es luz.
+- Desde automatizaciones: servicio `pvpc_bonosocial.conciliar_factura` (y `pvpc_bonosocial.leer_facturas` para leer PDF sin introducirlos).
 
 > ⚠️ La lectura automática del PDF solo funciona con la **Comercializadora Regulada, Gas & Power (Naturgy)**. Con otras, escribe los datos a mano o mira [Voluntarios](ES-Voluntarios).
 

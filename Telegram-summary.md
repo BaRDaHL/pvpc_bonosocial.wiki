@@ -18,6 +18,8 @@ To send to Telegram you need the **[Telegram bot](https://www.home-assistant.io/
 
 **Defaults:** both messages on, at 07:00 and 21:05; 4 slots in the morning and 3 in the evening, 3 hours each; with today's consumption and without the bill; with the period letter; "colour bars" format; and in the evening, also today's remaining hours.
 
+With [Datadis](Datadis) as the only source, today's consumption arrives late, and the evening message says so: "≈… kWh (estimated; data until …)" if the pending hours were estimated, "Used until 14:00" if only what was received counts, or "no data yet". The current bill shows "≈ … provisional" while hours are missing.
+
 ## Table formats
 
 | Price first | Colour on the price | Fixed-width bar | Two columns |

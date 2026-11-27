@@ -4,13 +4,27 @@ The integration ships its own card and loads it by itself; nothing else to insta
 
 ![Card, light theme](images/card-v3-light.png) ![Card, dark theme](images/card-v3-dark.png)
 
-It shows the current price with the icon coloured by price, today's (blue) and tomorrow's (yellow) min and max, the hourly chart with peak and standard hours shaded on working days, the bills (current and estimated; the previous one if you turn it on) and, if you want, closed bills over time.
+It shows the current price with the icon coloured by price, today's (blue) and tomorrow's (yellow) min and max, the hourly chart with peak and standard hours shaded on working days, the bills (current and estimated; the previous one if you turn it on) and, if you want, closed bills over time. An amount with "≈" is provisional: it includes estimated hours the source has not published yet (or, without a source, it is approximate).
 
-Tap the icon to open the full card in a window, with the **Compare tariffs** button: it opens, alongside (below on mobile), the top 4 offers with CNMC links and the **Send to Telegram** button ([Compare tariffs](Compare-tariffs)).
+The card and its editor follow the Home Assistant language: Spanish, English, Catalan, Galician or Basque (English for any other).
 
 | With bills over time | Min and max in rows |
 |---|---|
 | ![With bills over time](images/card-facturas-v3.png) | ![Min and max in rows](images/card-rows-v3.png) |
+
+## The window
+
+Tap the icon to open the full card in a window: with the three bills, the min and max, the chart and the bills over time, even if the card on your dashboard is simpler. Below there are up to three buttons. Each one opens its panel on the right (below on mobile), and opening one closes the other:
+
+- **Upload bill** (when the card has a supply): choose one or more PDFs, or a ZIP, and they are read inside your Home Assistant. Each bill shows its data (period, issue date, total and kWh) for you to check and fix before **Save**; the ones that cannot be read are listed apart. No PDF? **Add by hand**. More in [Actual bills](Actual-bills).
+- **Compare tariffs**: asks the CNMC and shows the verdict, what you pay, the top 3 offers with their links, the thermometer, the notes and the **Send to Telegram** button (or to the target you chose). More in [Compare tariffs](Compare-tariffs).
+- **History**: one row per month with the best offer, the CNMC forecast and what you paid; tap a month for its 3 cheapest offers. More in [History](Compare-tariffs#history).
+
+Saving bills and comparing tariffs need a Home Assistant administrator user.
+
+| Upload bill | History |
+|---|---|
+| ![Upload bill](images/upload-bill-v3-light.png) | ![Comparison history](images/history-card-v3-light.png) |
 
 ## Editor
 

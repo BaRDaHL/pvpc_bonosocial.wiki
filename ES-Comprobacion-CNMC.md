@@ -8,7 +8,9 @@ Rueda dentada **⚙** del suministro → **Cambiar datos del suministro** → ú
 
 ## Resultado
 
-`sensor.pvpc_bs_comprobacion_factura`: *correcta* (≤ 0,10 € de diferencia), *no cuadra*, *no comparable* (la CNMC no aplica el arrastre del bono), *sin comprobar* o *la CNMC no responde* (se reintenta de madrugada). En los atributos: lo cobrado, lo de la CNMC, la diferencia y el desglose. Si no cuadra, sale un aviso en **Reparaciones**; si lo ignoras, no vuelve para esa factura.
+`sensor.pvpc_bs_comprobacion_factura`: *correcta* (hasta 0,99 € de diferencia: por debajo casi siempre es el reparto horario de la curva, no un error de la factura), *no cuadra*, *no comparable* (la CNMC no aplica el arrastre del bono, o faltan horas de consumo), *aproximada* (suministro sin fuente: sin curva horaria real, sin aviso), *sin comprobar* o *la CNMC no responde* (se reintenta de madrugada). En los atributos: lo cobrado, lo de la CNMC, la diferencia y el desglose. Si no cuadra, sale un aviso en **Reparaciones**; si lo ignoras, no vuelve para esa factura.
+
+Al arrancar, las facturas ya comprobadas se revisan con las reglas vigentes (margen, límite del bono, arrastre) sin volver a preguntar a la CNMC, y los avisos se ponen de acuerdo con ellas.
 
 La curva horaria se ajusta a los kWh del contador de la factura en cada periodo, así que una diferencia es de la factura, no de tu medidor.
 
