@@ -16,7 +16,7 @@ La primera descarga trae los últimos 13 meses. Para importar el CSV que se desc
 - **Días de cambio de hora:** las horas se colocan por su posición. Si la distribuidora manda sumadas en una sola las dos horas repetidas de octubre, se reparten a medias.
 - **Días rechazados:** se vuelven a pedir solos (como mucho un mes al día, cada mes una vez por semana y hasta 8 veces). Si luego llegan bien, salen de la lista `dias_rechazados` de `sensor.pvpc_bs_estado_datadis`.
 - Datadis solo deja hacer la misma consulta **una vez cada 24 h** (si no, error 429 y un día más bloqueado). La integración consulta cada 24 h 10 min y nunca repite una consulta idéntica antes de 24 h, aunque borres y vuelvas a crear la cuenta.
-- Si un rango llega vacío, lo pide **mes a mes** (algunas distribuidoras fallan el rango entero por un mes), como mucho una vez por semana.
+- Si un rango llega vacío, o falla dos veces seguidas, lo pide **mes a mes** (algunas distribuidoras fallan el rango entero por un mes), como mucho una vez por semana. Si Datadis lo corta a mitad, sigue al día siguiente con los que falten: hasta entonces el estado es *Faltan meses por descargar* y el atributo `meses_pendientes` dice cuáles.
 - Los avisos de la distribuidora (`distributorError`) salen en el atributo `detalle_error` de `sensor.pvpc_bs_estado_datadis`.
 - Si Datadis falla, no afecta a nada más; cuando vuelve a dar datos, se rellena hacia atrás.
 - Datadis publica con **1 a 5 días de retraso**. Mientras, lo que falta se estima con tu consumo de las últimas semanas (cifras con «≈», y `estado_datos` en *Pendiente de datos*); con la opción *Factura en curso: solo lo recibido* del suministro, no se estima. Para tenerlo al día, usa **Las dos** fuentes.

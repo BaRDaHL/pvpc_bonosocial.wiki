@@ -16,7 +16,7 @@ The first download brings the last 13 months. To import the CSV downloaded from 
 - **DST days:** hours are placed by position. If the distributor sends October's two repeated hours added up in one, they are split in half.
 - **Rejected days:** requested again automatically (at most one month a day, each month once a week and up to 8 times). If they later arrive fine, they leave the `dias_rechazados` list of `sensor.pvpc_bs_estado_datadis`.
 - Datadis allows the same query **once every 24 h** (otherwise HTTP 429 and one more day blocked). The integration queries every 24 h 10 min and never repeats an identical query within 24 h, even if you delete and re-create the account.
-- If a range comes back empty, it retries **month by month** (some distributors fail the whole range because of one month), at most once a week.
+- If a range comes back empty, or fails twice in a row, it retries **month by month** (some distributors fail the whole range because of one month), at most once a week. If Datadis cuts it short, it goes on the next day with the missing ones: until then the status is *Months still to download* and the `meses_pendientes` attribute lists them.
 - Distributor warnings (`distributorError`) appear in the `detalle_error` attribute of `sensor.pvpc_bs_estado_datadis`.
 - If Datadis fails, nothing else is affected; when it returns data, the gap is filled backwards.
 - Datadis publishes **1 to 5 days late**. Meanwhile, what is missing is estimated from your consumption over the last weeks (figures marked "≈", and `estado_datos` *Waiting for data*); with the supply's *Current bill: only what has been received* option, nothing is estimated. To stay up to date, use **Both** sources.

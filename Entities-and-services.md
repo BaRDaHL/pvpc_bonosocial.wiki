@@ -48,7 +48,7 @@ Up to v1.x they were durations in hours ("0.5" = half an hour): a template with 
 
 | Entity | Meaning |
 |---|---|
-| `estado_datadis` | Status of each account: *With data*, *No data*, *No recent data*, *Waiting for the first query*, *Wrong user or password* or *Datadis not responding*. Attributes: `ultimo_dia` (last day with data), `ultima_consulta`, `proxima_consulta`, `dias_rechazados`, `detalle_error` and `historico` (progress of the full history download). With several accounts, the second and later ones carry their name at the end |
+| `estado_datadis` | Status of each account: *With data*, *Months still to download*, *No data*, *No recent data*, *Waiting for the first query*, *Wrong user or password* or *Datadis not responding*. Attributes: `ultimo_dia` (last day with data), `ultima_consulta`, `proxima_consulta`, `dias_rechazados`, `meses_pendientes`, `detalle_error` and `historico` (progress of the full history download). With several accounts, the second and later ones carry their name at the end |
 
 Each account stores its curve in the statistic `pvpc_bonosocial:energia_datadis_<name>`.
 

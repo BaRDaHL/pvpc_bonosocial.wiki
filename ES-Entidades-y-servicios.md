@@ -48,7 +48,7 @@ Hasta la v1.x eran duraciones en horas («0,5» = media hora): una plantilla con
 
 | Entidad | Qué es |
 |---|---|
-| `estado_datadis` | Estado de cada cuenta: *Con datos*, *Sin datos*, *Sin datos recientes*, *Esperando la primera consulta*, *Usuario o contraseña incorrectos* o *Datadis no responde*. Atributos: `ultimo_dia` (último día con datos), `ultima_consulta`, `proxima_consulta`, `dias_rechazados`, `detalle_error` y `historico` (cómo va la descarga del histórico completo). Con varias cuentas, la segunda y siguientes llevan su nombre detrás |
+| `estado_datadis` | Estado de cada cuenta: *Con datos*, *Faltan meses por descargar*, *Sin datos*, *Sin datos recientes*, *Esperando la primera consulta*, *Usuario o contraseña incorrectos* o *Datadis no responde*. Atributos: `ultimo_dia` (último día con datos), `ultima_consulta`, `proxima_consulta`, `dias_rechazados`, `meses_pendientes`, `detalle_error` y `historico` (cómo va la descarga del histórico completo). Con varias cuentas, la segunda y siguientes llevan su nombre detrás |
 
 Cada cuenta guarda su curva en la estadística `pvpc_bonosocial:energia_datadis_<nombre>`.
 
