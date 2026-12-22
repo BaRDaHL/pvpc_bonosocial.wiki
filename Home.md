@@ -12,7 +12,7 @@ Es gratis y lo seguirá siendo. Si te ayuda, [invítame a un café ☕](https://
 
 | Guía | Para qué |
 |---|---|
-| [Instalación](ES-Instalacion) | Requisitos, HACS, primera configuración y actualizar |
+| [Instalación](ES-Instalacion) | Requisitos, Marketplace (antes HACS), primera configuración y actualizar |
 | [Suministro](ES-Suministro) | Tu contrato: potencia, bono social y fuente de consumo |
 | [Facturas reales](ES-Facturas) | Subir las facturas (desde la tarjeta o en PDF) para afinarlo todo |
 | [Tarjeta](ES-Tarjeta) | Precios, factura, evolución de facturas, subir facturas y comparativa de tarifas |

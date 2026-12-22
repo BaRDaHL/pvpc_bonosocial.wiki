@@ -9,9 +9,9 @@
 
 ## Install
 
-It is in the **HACS** default store (no custom repository needed).
+It is in the Home Assistant **Marketplace**, called HACS before 2026.11 (no custom repository needed).
 
-1. [![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=BaRDaHL&repository=pvpc_bonosocial&category=integration) (or search **PVPC + Bono Social** in HACS).
+1. [![Open in the Marketplace](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=BaRDaHL&repository=pvpc_bonosocial&category=integration) (or search **PVPC + Bono Social** in the Marketplace).
 2. **Download** it and restart Home Assistant.
 3. [![Add integration](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=pvpc_bonosocial) (or **Settings → Devices & services → Add integration → PVPC + Bono Social**). Choose the tariff (Peninsula/Balearics) and, optionally, your ESIOS token.
 4. If PVPC Next is installed, the wizard offers to import it with its history. Make a backup first ([Migration](Migration)).
@@ -20,7 +20,7 @@ Then [add a supply](Supply) to get the bill.
 
 ## Update
 
-HACS shows the new version: **Download** and restart Home Assistant. The card reloads by itself, because its address changes with every version. If you still see the old one, see the [FAQ](FAQ). When going from 1.x to 2.0, check any template using the "… in" entities ([Migration](Migration)).
+The Marketplace shows the new version: **Download** and restart Home Assistant. The card reloads by itself, because its address changes with every version. If you still see the old one, see the [FAQ](FAQ). When going from 1.x to 2.0, check any template using the "… in" entities ([Migration](Migration)).
 
 ## Integration options
 

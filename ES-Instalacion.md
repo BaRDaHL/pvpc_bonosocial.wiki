@@ -9,9 +9,9 @@
 
 ## Instalar
 
-Está en la tienda oficial de **HACS** (no hace falta añadir ningún repositorio personalizado).
+Está en el **Marketplace** de Home Assistant, que hasta la 2026.11 se llamaba HACS (no hace falta añadir ningún repositorio personalizado).
 
-1. [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=BaRDaHL&repository=pvpc_bonosocial&category=integration) (o busca **PVPC + Bono Social** en HACS).
+1. [![Abrir en el Marketplace](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=BaRDaHL&repository=pvpc_bonosocial&category=integration) (o busca **PVPC + Bono Social** en el Marketplace).
 2. **Descárgala** y reinicia Home Assistant.
 3. [![Añadir integración](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=pvpc_bonosocial) (o **Ajustes → Dispositivos y servicios → Añadir integración → PVPC + Bono Social**). Elige la tarifa (Península/Baleares) y, si lo tienes, tu token de ESIOS.
 4. Si tienes PVPC Next, el asistente te ofrece importarlo con su historial. Haz antes una copia de seguridad ([Migración](ES-Migracion)).
@@ -20,7 +20,7 @@ Después, [añade un suministro](ES-Suministro) para tener la factura.
 
 ## Actualizar
 
-HACS avisa de la versión nueva: **Descargar** y reinicia Home Assistant. La tarjeta se recarga sola, porque su dirección cambia con cada versión. Si aun así ves la vieja, mira las [Preguntas frecuentes](ES-Preguntas-frecuentes). Al pasar de la 1.x a la 2.0, revisa las plantillas que usen las entidades «… en» ([Migración](ES-Migracion)).
+El Marketplace avisa de la versión nueva: **Descargar** y reinicia Home Assistant. La tarjeta se recarga sola, porque su dirección cambia con cada versión. Si aun así ves la vieja, mira las [Preguntas frecuentes](ES-Preguntas-frecuentes). Al pasar de la 1.x a la 2.0, revisa las plantillas que usen las entidades «… en» ([Migración](ES-Migracion)).
 
 ## Opciones de la integración
 

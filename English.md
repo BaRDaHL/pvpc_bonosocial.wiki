@@ -12,7 +12,7 @@ It is free and always will be. If it helps you, [buy me a coffee ☕](https://bu
 
 | Guide | What for |
 |---|---|
-| [Installation](Installation) | Requirements, HACS, first setup and updating |
+| [Installation](Installation) | Requirements, Marketplace (formerly HACS), first setup and updating |
 | [Supply](Supply) | Your contract: power, social bonus and consumption source |
 | [Actual bills](Actual-bills) | Upload your bills (from the card or as PDF) to fine-tune everything |
 | [Card](Card) | Prices, bill, bill history, bill upload and tariff comparison |
